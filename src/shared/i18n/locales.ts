@@ -132,7 +132,6 @@ export const fr: Dict = {
   'common.save': 'Enregistrer',
   'common.theme': 'Changer de thème',
 
-  'privacy.link': 'politique de confidentialité',
   'privacy.title': 'Politique de confidentialité',
   'privacy.h1': "Données collectées",
   'privacy.p1': "Aucune. Cette démo n'a ni compte ni serveur de données : tout ce que vous saisissez ou importez reste dans votre navigateur et disparaît au rechargement de la page.",
@@ -188,7 +187,6 @@ export const fr: Dict = {
   'canvas.tidyHint': 'Replace automatiquement toutes les cartes et recadre la vue',
   'card.collapse': 'Replier la descendance',
   'card.expand': 'Déplier la descendance',
-  'card.floating': 'Personne non rattachée (un parent a été supprimé)',
 
   'sex.MALE': 'Homme',
   'sex.FEMALE': 'Femme',
@@ -231,7 +229,6 @@ export const fr: Dict = {
   'form.firstName': 'Prénom',
   'form.lastName': 'Nom',
   'form.sex': 'Sexe',
-  'form.choose': 'Choisir…',
   'form.linkType': 'Type de lien',
   'form.otherParent': 'Autre parent',
   'form.coupleWith': 'En couple avec',
@@ -240,7 +237,6 @@ export const fr: Dict = {
   'form.deceased': 'Décédé(e)',
   'form.death': 'Décès',
   'form.deathPlace': 'Lieu de décès',
-  'form.more': 'Plus de détails (facultatif)',
   'form.middleNames': 'Autres prénoms',
   'form.birthName': 'Nom de naissance',
   'form.nickname': 'Surnom',
@@ -489,7 +485,6 @@ export const en: Dict = {
   'common.save': 'Save',
   'common.theme': 'Toggle theme',
 
-  'privacy.link': 'privacy policy',
   'privacy.title': 'Privacy policy',
   'privacy.h1': "Data collected",
   'privacy.p1': "None. This demo has no accounts and no data server: everything you enter or import stays in your browser and disappears when the page is reloaded.",
@@ -545,7 +540,6 @@ export const en: Dict = {
   'canvas.tidyHint': 'Automatically re-arranges all cards and fits the view',
   'card.collapse': 'Collapse descendants',
   'card.expand': 'Expand descendants',
-  'card.floating': 'Unattached person (a parent was deleted)',
 
   'sex.MALE': 'Male',
   'sex.FEMALE': 'Female',
@@ -588,7 +582,6 @@ export const en: Dict = {
   'form.firstName': 'First name',
   'form.lastName': 'Last name',
   'form.sex': 'Sex',
-  'form.choose': 'Choose…',
   'form.linkType': 'Link type',
   'form.otherParent': 'Other parent',
   'form.coupleWith': 'In a couple with',
@@ -597,7 +590,6 @@ export const en: Dict = {
   'form.deceased': 'Deceased',
   'form.death': 'Death',
   'form.deathPlace': 'Place of death',
-  'form.more': 'More details (optional)',
   'form.middleNames': 'Middle names',
   'form.birthName': 'Birth name',
   'form.nickname': 'Nickname',
