@@ -9,4 +9,4 @@ dist/
 tsconfig.tsbuildinfo
 
 *.md
-!README.md
+!/README.md
